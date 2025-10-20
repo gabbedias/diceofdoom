@@ -1,0 +1,157 @@
+.game {
+  position: relative;
+  width: 800px;
+  height: 800px;
+  background: url("imgs/bg_game.png") center/contain no-repeat;
+}
+
+.player {
+  width: 92px;
+  height: 126px;
+  background: url("imgs/player.png") center/contain no-repeat;
+  position: absolute;
+  left: 200px;
+  top: 500px;
+  transform: translate(-50%, -50%);
+}
+
+.zombie {
+  display: none;
+}
+
+#zombie1 {
+  width: 88px;
+  height: 117px;
+  background: url("imgs/zombie1.png") center/contain no-repeat;
+  position: absolute;
+  right: 200px;
+  bottom: 237px;
+}
+
+#zombie2 {
+  width: 117px;
+  height: 136px;
+  background: url("imgs/zombie2.png") center/contain no-repeat;
+  position: absolute;
+  right: 70px;
+  bottom: 237px;
+}
+
+.postit {
+  position: absolute;
+  width: 417px;
+  height: 312px;
+  right: 20px;
+  top: 80px;
+  background: url("imgs/post_it.png") center/cover no-repeat;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.postit .actions {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@font-face {
+  font-family: "Minecraftia-Regular";
+  src: url("fonts/Minecraftia-Regular.ttf") format("truetype");
+}
+
+.postit #text {
+  font-family: "Minecraftia-Regular";
+  font-size: 18px;
+  color: rgb(6, 21, 84);
+}
+
+.btn {
+  width: 120px;
+  height: 40px;
+  border: none;
+  padding-top: 7px;
+  background: url("imgs/button.png") center/contain no-repeat;
+  cursor: pointer;
+  margin-top: 15px;
+  color: #000000;
+  font-family: "Minecraftia-Regular";
+  font-size: 12px;
+  text-shadow: 1px 1px 2px #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn:hover {
+  filter: brightness(1.1);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.heart {
+  width: 48px;
+  height: 40px;
+  background: url("imgs/heart.png") center/contain no-repeat;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+#healthContainer {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  z-index: 50;
+}
+
+.game-over{
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  z-index: 999;
+  visibility: hidden;
+}
+
+.game-over img{
+  position: relative;
+  z-index: 1;
+  display: block;
+  max-width: 70%;
+  max-height: 70%;
+}
+
+.btn-restart{
+  position: relative;
+  z-index: 2;
+  width: 160px;
+  height: 44px;
+  border: none;
+  padding-top: 7px;
+  background: url("imgs/button.png") center/contain no-repeat;
+  cursor: pointer;
+  color: #000;
+  font-family: "Minecraftia-Regular";
+  font-size: 14px;
+  text-shadow: 1px 1px 2px #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-restart:hover {
+  filter: brightness(1.1);
+}
+
+.btn-restart:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <title>Dice of Doom</title>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game"> <!-- Main Container -->
+        <div id="gameOver" class="game-over"> <!-- Game over image -->
+            <img src="imgs/gameover.png" alt="Game Over">
+            <button id="btnRestart" class="btn-restart">Restart</button>
+        </div>
+    <!-- HUD -->
+        <div class="hud">
+            <span class="badge" id="healthContainer"></span>
+        </div>
+
+    <!-- Player -->
+        <div class="player"></div>
+    
+    <!-- Zombies -->
+        <div class="zombie" id="zombie1"></div>
+        <div class="zombie" id="zombie2"></div>
+
+    <!-- Message card - "post-it" -->
+        <div class="postit">
+            <div id="text">
+                You wake up in a cold cell. There is a dusty chest and a heavy door.
+                Roll the dice to decide your fate…
+            </div>
+            <div class="actions">
+                <button id="btnDice" class="btn">Roll Dice</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
